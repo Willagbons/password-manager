@@ -3,7 +3,6 @@
 * Created by: Will Agbonselobho
 * Powered by React, Node.js, Express, and SQLite
 * Current OS support: **Windows**, **Linux**, **macOS**
-* MIT License
 
 # Appendix
 
@@ -112,7 +111,6 @@ npm start
 * **Secure Headers**: Helmet.js for additional security
 * **CORS Protection**: Configurable cross-origin resource sharing
 
-## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
